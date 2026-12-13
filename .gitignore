@@ -1,0 +1,4 @@
+# This repository only holds the profile.
+*
+!/.gitignore
+!/README.md
